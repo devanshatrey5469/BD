@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happiest Birthday Shipra 🎉</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<audio id="bgMusic" src="music.mp3" loop></audio>
+
+<canvas id="confetti"></canvas>
+<canvas id="fireworks"></canvas>
+<div id="balloons"></div>
+
+<div class="container">
+
+  <!-- SLIDE 1 -->
+  <div class="slide active">
+    <h1>Happy Birthday Shipra 🎂</h1>
+    <p class="emotional">
+      Some people don’t need to be close<br>
+      to make you feel supported.<br><br>
+      Today is a reminder of that.
+    </p>
+    <button onclick="nextSlide()">Continue</button>
+  </div>
+
+  <!-- SLIDE 2 -->
+  <div class="slide">
+    <h2>🎵 Let the celebration begin</h2>
+    <p>
+      This is your day.<br>
+      Take a moment, smile,<br>
+      and enjoy what’s ahead ✨
+    </p>
+    <button onclick="startMusic(); nextSlide()">Start 🎶</button>
+  </div>
+
+  <!-- PHOTO 1 -->
+  <div class="slide">
+    <img src="photo1.jpg" class="big-photo">
+    <p class="message">
+      Your smile brings calm,<br>
+      and makes moments lighter.
+    </p>
+    <button onclick="burstBalloons(); nextSlide()">Next</button>
+  </div>
+
+  <!-- PHOTO 2 -->
+  <div class="slide">
+    <img src="photo2.jpg" class="big-photo">
+    <p class="message">
+      You carry strength quietly,<br>
+      and that’s something rare.
+    </p>
+    <button onclick="burstBalloons(); nextSlide()">Next</button>
+  </div>
+
+  <!-- PHOTO 3 -->
+  <div class="slide">
+    <img src="photo3.jpg" class="big-photo">
+    <p class="message">
+      Wishing you happiness,<br>
+      growth, and peace ahead.
+    </p>
+    <button onclick="burstBalloons(); nextSlide()">Next</button>
+  </div>
+
+  <!-- MESSAGE SLIDE 1 -->
+  <div class="slide">
+    <h2>💛 A Small Thought</h2>
+    <p class="message">
+      Some people bring comfort,<br>
+      just by being themselves.<br><br>
+      That matters more than words.
+    </p>
+    <button onclick="nextSlide()">Next</button>
+  </div>
+
+  <!-- MESSAGE SLIDE 2 -->
+  <div class="slide">
+    <h2>🌼 Always Remember</h2>
+    <p class="message">
+      You deserve good things,<br>
+      genuine smiles, and peace of mind.
+    </p>
+    <button onclick="nextSlide()">Final</button>
+  </div>
+
+  <!-- FINAL SLIDE -->
+  <div class="slide">
+    <h1 class="final-title">Happiest Birthday Shipra 🎉</h1>
+    <p class="final-text">
+      Stay happy, keep smiling 💛<br><br>
+      — Devansh
+    </p>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
